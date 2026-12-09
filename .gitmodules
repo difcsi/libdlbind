@@ -1,3 +1,4 @@
 [submodule "example/libsystrap"]
 	path = example/libsystrap
 	url = https://github.com/stephenrkell/libsystrap.git
+	branch = upstream-fixes
